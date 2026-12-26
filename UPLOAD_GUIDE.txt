@@ -1,0 +1,17 @@
+TECHNOVA — GITHUB TO NETLIFY
+
+1. Extract the ZIP on your computer.
+2. On GitHub, create a NEW PRIVATE repository named technova-store.
+3. Open the empty repository. Choose Add file > Upload files.
+4. Open the extracted TECHNOVA_Netlify_Store folder. Select everything INSIDE it, including the netlify folder, and drag it into GitHub. Do not upload only the ZIP file or the outer folder.
+5. Scroll down and click Commit changes.
+6. Sign in to Netlify. Choose Add new project > Import an existing project > GitHub. Authorize GitHub if asked, then select technova-store.
+7. Build settings: leave Build command blank; set Publish directory to a single dot: .
+8. Deploy the site.
+9. In Netlify, open your site settings/configuration and find Environment variables.
+10. Add ADMIN_PASSWORD with a NEW strong, unique password. Do not reuse the password you shared in chat.
+11. Add SESSION_SECRET with a long random secret (at least 32 characters). Keep it private.
+12. Save variables, then go to Deploys and trigger a new deploy.
+13. Open the Netlify site URL, click Admin, sign in, add a product, upload a small image, tick Publish on storefront and save.
+
+IMPORTANT: Never put ADMIN_PASSWORD or SESSION_SECRET in GitHub. Keep the GitHub repository private. This starter store uses Netlify Blobs for product data. It does not yet process card/mobile-money payments, calculate shipping or automatically order from suppliers. Confirm stock, shipping price and delivery to Uganda before taking customer payment.
